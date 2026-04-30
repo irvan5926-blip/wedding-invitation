@@ -47,7 +47,7 @@ export const weddingConfig = {
     parents: 'Putri dari Bapak H. Maharani & Ibu Hj. Sari Wulandari',
     instagram: 'aisyah.putri',
     photo:
-      'https://images.unsplash.com/photo-1525258801723-fcde00b0a4f1?auto=format&fit=crop&w=900&q=80',
+      'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=80',
   },
   groom: {
     name: 'Rangga Aditya',
